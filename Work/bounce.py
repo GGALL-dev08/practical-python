@@ -9,5 +9,7 @@ while trials < 10:
     trials += 1
     round (start) 
     print (trials, start)
-    
+
+# Exercise 1.6
+
 
